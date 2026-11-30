@@ -1,5 +1,5 @@
-DATE: 2026-11-29
+DATE: 2026-11-30
 COUNT: 0
-STATUS: hh.ru: OK (40); Работа России: OK (15); zarplata.ru: OK (20); SuperJob: OK (6); Avito: заблокирован, пропущен
+STATUS: hh.ru: OK (40); Работа России: OK (19); zarplata.ru: OK (19); SuperJob: OK (6); Avito: заблокирован, пропущен
 ---
 
