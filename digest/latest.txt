@@ -1,5 +1,7 @@
-DATE: 2026-12-03
-COUNT: 0
-STATUS: hh.ru: OK (40); Работа России: OK (5); zarplata.ru: OK (20); SuperJob: OK (6); Avito: заблокирован, пропущен
+DATE: 2026-12-04
+COUNT: 1
+STATUS: hh.ru: OK (40); Работа России: OK (10); zarplata.ru: OK (20); SuperJob: OK (6); Avito: заблокирован, пропущен
 ---
-
+Официант в ресторан Томато
+Зарплата: не указана
+Ссылка: https://hh.ru/vacancy/140120495
