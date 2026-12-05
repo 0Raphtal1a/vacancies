@@ -1,7 +1,7 @@
-DATE: 2026-12-04
+DATE: 2026-12-05
 COUNT: 1
-STATUS: hh.ru: OK (40); Работа России: OK (10); zarplata.ru: OK (20); SuperJob: OK (6); Avito: заблокирован, пропущен
+STATUS: hh.ru: OK (40); Работа России: OK (2); zarplata.ru: OK (20); SuperJob: OK (6); Avito: заблокирован, пропущен
 ---
-Официант в ресторан Томато
+Менеджер по работе с клиентами/специалист МФЦ
 Зарплата: не указана
-Ссылка: https://hh.ru/vacancy/140120495
+Ссылка: https://hh.ru/vacancy/140151652
