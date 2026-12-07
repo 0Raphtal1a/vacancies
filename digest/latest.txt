@@ -1,8 +1,5 @@
-DATE: 2026-12-06
-COUNT: 1
-STATUS: hh.ru: OK (40); Работа России: OK (17); zarplata.ru: OK (19); SuperJob: OK (6); Avito: заблокирован, пропущен
+DATE: 2026-12-07
+COUNT: 0
+STATUS: hh.ru: OK (40); Работа России: OK (12); zarplata.ru: OK (16); SuperJob: OK (6); Avito: заблокирован, пропущен
 ---
-Главный специалист
-Зарплата: от 30000 до 50000 руб.
-Номер для связи: +7(906) 626-26-56
-Ссылка: https://trudvsem.ru/vacancy/card/1147154070656/5de357bc-d5c1-11f0-b730-d758e7e1c196
+
