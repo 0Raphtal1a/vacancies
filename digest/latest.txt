@@ -1,7 +1,5 @@
-DATE: 2026-12-20
-COUNT: 1
-STATUS: hh.ru: OK (40); Работа России: ошибка, пропущен; zarplata.ru: OK (14); SuperJob: OK (4); Avito: заблокирован, пропущен
+DATE: 2026-12-21
+COUNT: 0
+STATUS: hh.ru: OK (40); Работа России: ошибка, пропущен; zarplata.ru: OK (14); SuperJob: OK (3); Avito: заблокирован, пропущен
 ---
-Оператор очистных сооружений
-Зарплата: не указана
-Ссылка: https://hh.ru/vacancy/140796393
+
