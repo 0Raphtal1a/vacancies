@@ -1,5 +1,11 @@
-DATE: 2026-12-27
-COUNT: 0
-STATUS: hh.ru: OK (40); Работа России: ошибка, пропущен; zarplata.ru: OK (14); SuperJob: OK (2); Avito: заблокирован, пропущен
+DATE: 2026-12-28
+COUNT: 2
+STATUS: hh.ru: OK (40); Работа России: ошибка, пропущен; zarplata.ru: OK (13); SuperJob: OK (2); Avito: заблокирован, пропущен
 ---
+Сотрудник пункта выдачи wildberries и ozon
+Зарплата: не указана
+Ссылка: https://hh.ru/vacancy/141111155
 
+Сотрудник пункта выдачи wildberries и ozon
+Зарплата: не указана
+Ссылка: https://efremov.zarplata.ru/vacancy/141111155
